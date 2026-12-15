@@ -1,0 +1,1123 @@
+{
+ "versao": 1,
+ "atualizadoEm": "14/12/2026, 23:59 (Recife, UTC-3)",
+ "frase": "O Salmos Trap cresce devagar e estável (cerca de 107 views por dia), a DISCOPRAISE segue grande mas com streams em queda desde agosto, e o seu Instagram perdeu alcance esta semana.",
+ "topo": [
+  {
+   "v": 2253,
+   "tipo": "n",
+   "rotulo": "Salmos Trap: views",
+   "det": "+751 em 7 dias. View é cada vez que alguém assistiu a um vídeo."
+  },
+  {
+   "v": 19,
+   "tipo": "n",
+   "rotulo": "Salmos Trap: inscritos",
+   "det": "+2 na semana. Inscrito é quem segue o canal."
+  },
+  {
+   "v": 699,
+   "tipo": "n",
+   "rotulo": "Cantando Memórias: views",
+   "det": "1 inscrito. Primeira semana com vídeos medida, sem comparação ainda."
+  },
+  {
+   "v": "1,05 mi",
+   "tipo": "t",
+   "rotulo": "DISCOPRAISE: inscritos no YouTube",
+   "det": "Canal oficial, 530 vídeos. Lido em 14/12 à noite."
+  },
+  {
+   "v": 633848,
+   "tipo": "n",
+   "rotulo": "DISCOPRAISE: ouvintes mensais no Spotify",
+   "det": "Pessoas diferentes que ouviram no último mês. Eram 618.410 em 02/12 (+15.438). O painel da The Orchard marca 632,09 mil, com 350,73 mil seguidores."
+  },
+  {
+   "v": 49629,
+   "tipo": "n",
+   "rotulo": "Seu Instagram: seguidores",
+   "det": "−13 em relação a ontem e −53 desde 06/12. Variação pequena, mas só para baixo."
+  }
+ ],
+ "salmos": {
+  "inscritos": 19,
+  "views": 2253,
+  "serie": [
+   {
+    "d": "04/12",
+    "views": 1190,
+    "subs": 14
+   },
+   {
+    "d": "05/12",
+    "views": 1214,
+    "subs": 15
+   },
+   {
+    "d": "06/12",
+    "views": 1409,
+    "subs": 17
+   },
+   {
+    "d": "07/12",
+    "views": 1502,
+    "subs": 17
+   },
+   {
+    "d": "08/12",
+    "views": 1641,
+    "subs": 18
+   },
+   {
+    "d": "14/12",
+    "views": 2253,
+    "subs": 19
+   }
+  ],
+  "shortsViews": 1801,
+  "shortsQtd": 15,
+  "longosViews": 452,
+  "longosQtd": 19,
+  "topo": [
+   {
+    "nome": "Salmo 91 Cantado: Debaixo das Tuas Asas",
+    "tipo": "Short",
+    "views": 357,
+    "delta": 0
+   },
+   {
+    "nome": "Salmo 13: A madrugada não anda",
+    "tipo": "Short",
+    "views": 260,
+    "delta": null
+   },
+   {
+    "nome": "Salmo 139: Mesmo no escuro",
+    "tipo": "Short",
+    "views": 246,
+    "delta": 0
+   },
+   {
+    "nome": "Salmo 121 Cantado: Elevo os Meus Olhos",
+    "tipo": "Short",
+    "views": 183,
+    "delta": 2
+   },
+   {
+    "nome": "Salmo 1: Tem gente que seca no caminho",
+    "tipo": "Short",
+    "views": 174,
+    "delta": null
+   },
+   {
+    "nome": "Salmo 63: Ainda é madrugada",
+    "tipo": "Short",
+    "views": 172,
+    "delta": 0
+   },
+   {
+    "nome": "Salmo 130: Do fundo do poço",
+    "tipo": "Short",
+    "views": 111,
+    "delta": null
+   },
+   {
+    "nome": "Salmo 1 (vídeo antigo)",
+    "tipo": "Vídeo longo",
+    "views": 109,
+    "delta": 0
+   },
+   {
+    "nome": "Salmo 57 Cantado: Até a Tempestade Passar",
+    "tipo": "Short",
+    "views": 70,
+    "delta": 5
+   },
+   {
+    "nome": "Mix 37 min Lo-Fi Trap Gospel (dormir e orar)",
+    "tipo": "Vídeo longo",
+    "views": 59,
+    "delta": 43
+   },
+   {
+    "nome": "Mix 40 min Salmos de Proteção para Dormir",
+    "tipo": "Vídeo longo",
+    "views": 48,
+    "delta": 8
+   },
+   {
+    "nome": "Salmo 23 (vídeo antigo)",
+    "tipo": "Vídeo longo",
+    "views": 43,
+    "delta": 0
+   },
+   {
+    "nome": "SALMO 4 (vídeo antigo)",
+    "tipo": "Vídeo longo",
+    "views": 42,
+    "delta": 0
+   },
+   {
+    "nome": "Mix 1 hora Salmos para Dormir em Paz",
+    "tipo": "Vídeo longo",
+    "views": 22,
+    "delta": 2
+   },
+   {
+    "nome": "Salmo 13 Lo-Fi pra Noite Pesada",
+    "tipo": "Vídeo longo",
+    "views": 14,
+    "delta": null
+   },
+   {
+    "nome": "Mix 3 horas Salmo 91 para Dormir",
+    "tipo": "Vídeo longo",
+    "views": 13,
+    "delta": 6
+   }
+  ],
+  "texto": "Sem coleta de 09 a 13/12: o gráfico pula direto de 08 para 14/12. Mesmo assim o ritmo é parecido: cerca de 104 views por dia entre 04 e 07/12 e cerca de 107 por dia entre 07 e 14/12.",
+  "leituras": [
+   {
+    "lead": "80%",
+    "title": "das views vêm de Shorts",
+    "detail": "Cada Short rende em média 120 views; cada vídeo longo, cerca de 24."
+   },
+   {
+    "lead": "90%",
+    "title": "do crescimento da semana veio de vídeos novos",
+    "detail": "Os 9 vídeos novos somaram 676 views. Os 25 antigos subiram só +75."
+   },
+   {
+    "lead": "+43",
+    "title": "o mix de 37 minutos foi o que mais subiu entre os antigos",
+    "detail": "Um sinal pequeno, mas é o formato longo que a gente quer fazer crescer."
+   }
+  ],
+  "aviso": "O canal está vivo e crescendo todo dia, mas ainda em números pequenos (19 inscritos). Quem puxa são os Shorts novos. Os mixes longos, que dão horas assistidas, ainda estão fracos."
+ },
+ "cantando": {
+  "views": 699,
+  "videosLista": [
+   {
+    "nome": "Amanhã: Aniversário da Mãe (música dia 11 no Spotify)",
+    "tipo": "Short",
+    "views": 280
+   },
+   {
+    "nome": "Manda pra sua mãe: a música de aniversário (prévia)",
+    "tipo": "Short",
+    "views": 173
+   },
+   {
+    "nome": "Cheiro de café de mãe",
+    "tipo": "Short",
+    "views": 163
+   },
+   {
+    "nome": "Cada fio de prata no seu cabelo é uma oração",
+    "tipo": "Short",
+    "views": 45
+   },
+   {
+    "nome": "Música de Aniversário para Mãe (com letra)",
+    "tipo": "Vídeo longo",
+    "views": 38
+   }
+  ],
+  "texto": "Os 5 vídeos somam 699 views e o canal tem 1 inscrito. É a primeira coleta com vídeos, então não dá para dizer ainda se está subindo. Os Shorts da série “música para mãe” puxam tudo: o do lançamento de “Aniversário da Mãe” é o mais visto (280). Números da música no Spotify: sem coleta."
+ },
+ "disco": {
+  "ytInscritos": "1,05 mi",
+  "ytVideos": 530,
+  "spotifyOuvintes": 633848,
+  "spotifySeguidores": 350730,
+  "igSeguidores": "207,7 mil",
+  "maisVistos": [
+   {
+    "nome": "Se Eu Me Humilhar (Ao Vivo)",
+    "views": 338000000,
+    "display": "338 mi"
+   },
+   {
+    "nome": "Ouvir o Teu Falar (Ao Vivo)",
+    "views": 41000000,
+    "display": "41 mi"
+   },
+   {
+    "nome": "Favor de Deus (Ao Vivo)",
+    "views": 34000000,
+    "display": "34 mi"
+   },
+   {
+    "nome": "Pedra na Mão (Ao Vivo)",
+    "views": 27000000,
+    "display": "27 mi"
+   },
+   {
+    "nome": "Sou um Milagre (Ao Vivo)",
+    "views": 7000000,
+    "display": "7 mi"
+   },
+   {
+    "nome": "Lá Vou Eu (Ao Vivo)",
+    "views": 6900000,
+    "display": "6,9 mi"
+   }
+  ],
+  "recentes": [
+   {
+    "nome": "Imagem e Semelhança (Ao Vivo)",
+    "views": 498000,
+    "display": "498 mil"
+   },
+   {
+    "nome": "Domingou (Ao Vivo)",
+    "views": 450000,
+    "display": "450 mil"
+   },
+   {
+    "nome": "Pão da Vida (Ao Vivo)",
+    "views": 444000,
+    "display": "444 mil"
+   },
+   {
+    "nome": "Vou Prosseguir (Ao Vivo)",
+    "views": 417000,
+    "display": "417 mil"
+   },
+   {
+    "nome": "Eu Grito (Ao Vivo)",
+    "views": 225000,
+    "display": "225 mil"
+   },
+   {
+    "nome": "Divino Companheiro (Ao Vivo)",
+    "views": 150000,
+    "display": "150 mil"
+   },
+   {
+    "nome": "Cristo Está Comigo (Ao Vivo)",
+    "views": 121000,
+    "display": "121 mil"
+   },
+   {
+    "nome": "Meu Milagre, lyric video (Depois do Fim)",
+    "views": 58000,
+    "display": "58 mil"
+   },
+   {
+    "nome": "Tem Um Milagre, lyric video (Depois do Fim)",
+    "views": 50000,
+    "display": "50 mil"
+   },
+   {
+    "nome": "Pai de Amor, lyric video (Depois do Fim)",
+    "views": 47000,
+    "display": "47 mil"
+   }
+  ],
+  "spotifyTop": [
+   {
+    "nome": "Se Eu Me Humilhar (Ao Vivo)",
+    "plays": 55611002
+   },
+   {
+    "nome": "Salmos 121 (Ao Vivo)",
+    "plays": 35878047
+   },
+   {
+    "nome": "Ouvir o Teu Falar (Ao Vivo, 6:44)",
+    "plays": 16480637
+   },
+   {
+    "nome": "Ouvir o Teu Falar (Ao Vivo, 8:07)",
+    "plays": 13561907
+   },
+   {
+    "nome": "Favor de Deus (Ao Vivo)",
+    "plays": 7039109
+   }
+  ],
+  "situacao": [
+   {
+    "onde": "YouTube",
+    "num": "1,05 mi inscritos · 530 vídeos",
+    "lido": "14/12, ~23:45",
+    "st": "ok",
+    "stTxt": "Confirmado"
+   },
+   {
+    "onde": "Spotify",
+    "num": "633.848 ouvintes mensais",
+    "lido": "14/12, ~23:45",
+    "st": "ok",
+    "stTxt": "Confirmado"
+   },
+   {
+    "onde": "Instagram @discopraise",
+    "num": "207,7 mil seguidores",
+    "lido": "data desconhecida",
+    "st": "aviso",
+    "stTxt": "A confirmar"
+   },
+   {
+    "onde": "Views totais do canal",
+    "num": "sem coleta",
+    "lido": "—",
+    "st": "nada",
+    "stTxt": "Sem coleta"
+   }
+  ],
+  "nota": "Como conferi que é a banda oficial: o canal se apresenta como “canal oficial da DISCOPRAISE”, e a página do Spotify tem a biografia com você, Cláudio Gomez e Jota Albuquerque. O Instagram bloqueou a leitura direta; o número acima vem de um site de terceiros e precisa ser conferido no perfil.",
+  "notaYt": "Os valores de views do YouTube vêm arredondados pelo próprio site. “Se Eu Me Humilhar” sozinha tem 338 milhões de views, mais que todas as outras da lista juntas.",
+  "notaSpotify": "Músicas mais tocadas da DISCOPRAISE no Spotify, desde sempre. “Plays” é cada vez que alguém tocou a música."
+ },
+ "orchard": {
+  "lido": "14/12/2026",
+  "texto": "Fonte: painel The Orchard, leitura de 14/12/2026 (dados diários de 01/06 a 12/12). Stream é cada vez que alguém tocou uma música no Spotify, YouTube, Deezer e outras plataformas. *Dezembro vai só até 12/12.",
+  "kpis": [
+   {
+    "v": "839,29 mil",
+    "rotulo": "streams em 7 dias",
+    "det": "−0,9% em relação aos 7 dias anteriores. Quase estável."
+   },
+   {
+    "v": "3,56 mi",
+    "rotulo": "streams em 28 dias",
+    "det": "−2,0% em relação aos 28 dias anteriores. Pulos: 9,7% (gente que passou a música antes do fim)."
+   },
+   {
+    "v": "27,82 mi",
+    "rotulo": "streams de 1º/06 a 12/12",
+    "det": "Tudo o que a banda fez neste período."
+   },
+   {
+    "v": "288,38 mi",
+    "rotulo": "streams desde sempre",
+    "det": "Soma de toda a história da banda na The Orchard."
+   }
+  ],
+  "meses": [
+   {
+    "m": "Jun",
+    "v": 4238591
+   },
+   {
+    "m": "Jul",
+    "v": 4637063
+   },
+   {
+    "m": "Ago",
+    "v": 5090177
+   },
+   {
+    "m": "Set",
+    "v": 4350933
+   },
+   {
+    "m": "Out",
+    "v": 4017194
+   },
+   {
+    "m": "Nov",
+    "v": 3928012
+   },
+   {
+    "m": "Dez*",
+    "v": 1561856
+   }
+  ],
+  "semanas": [
+   {
+    "l": "01/06",
+    "v": 979
+   },
+   {
+    "l": "08/06",
+    "v": 1003
+   },
+   {
+    "l": "15/06",
+    "v": 972
+   },
+   {
+    "l": "22/06",
+    "v": 1011
+   },
+   {
+    "l": "29/06",
+    "v": 1009
+   },
+   {
+    "l": "06/07",
+    "v": 1026
+   },
+   {
+    "l": "13/07",
+    "v": 1051
+   },
+   {
+    "l": "20/07",
+    "v": 1044
+   },
+   {
+    "l": "27/07",
+    "v": 1074
+   },
+   {
+    "l": "03/08",
+    "v": 1218
+   },
+   {
+    "l": "10/08",
+    "v": 1128
+   },
+   {
+    "l": "17/08",
+    "v": 1134
+   },
+   {
+    "l": "24/08",
+    "v": 1157
+   },
+   {
+    "l": "31/08",
+    "v": 1053
+   },
+   {
+    "l": "07/09",
+    "v": 907
+   },
+   {
+    "l": "14/09",
+    "v": 1057
+   },
+   {
+    "l": "21/09",
+    "v": 1057
+   },
+   {
+    "l": "28/09",
+    "v": 956
+   },
+   {
+    "l": "05/10",
+    "v": 889
+   },
+   {
+    "l": "12/10",
+    "v": 887
+   },
+   {
+    "l": "19/10",
+    "v": 919
+   },
+   {
+    "l": "26/10",
+    "v": 909
+   },
+   {
+    "l": "02/11",
+    "v": 885
+   },
+   {
+    "l": "09/11",
+    "v": 987
+   },
+   {
+    "l": "16/11",
+    "v": 915
+   },
+   {
+    "l": "23/11",
+    "v": 900
+   },
+   {
+    "l": "30/11",
+    "v": 902
+   }
+  ],
+  "diarios28": [
+   {
+    "l": "15/11",
+    "v": 108990
+   },
+   {
+    "l": "16/11",
+    "v": 142114
+   },
+   {
+    "l": "17/11",
+    "v": 146918
+   },
+   {
+    "l": "18/11",
+    "v": 143001
+   },
+   {
+    "l": "19/11",
+    "v": 139828
+   },
+   {
+    "l": "20/11",
+    "v": 122651
+   },
+   {
+    "l": "21/11",
+    "v": 116525
+   },
+   {
+    "l": "22/11",
+    "v": 103670
+   },
+   {
+    "l": "23/11",
+    "v": 137684
+   },
+   {
+    "l": "24/11",
+    "v": 134447
+   },
+   {
+    "l": "25/11",
+    "v": 131821
+   },
+   {
+    "l": "26/11",
+    "v": 132398
+   },
+   {
+    "l": "27/11",
+    "v": 135033
+   },
+   {
+    "l": "28/11",
+    "v": 124253
+   },
+   {
+    "l": "29/11",
+    "v": 104306
+   },
+   {
+    "l": "30/11",
+    "v": 135049
+   },
+   {
+    "l": "01/12",
+    "v": 139431
+   },
+   {
+    "l": "02/12",
+    "v": 135821
+   },
+   {
+    "l": "03/12",
+    "v": 131223
+   },
+   {
+    "l": "04/12",
+    "v": 135683
+   },
+   {
+    "l": "05/12",
+    "v": 123047
+   },
+   {
+    "l": "06/12",
+    "v": 101276
+   },
+   {
+    "l": "07/12",
+    "v": 130061
+   },
+   {
+    "l": "08/12",
+    "v": 134345
+   },
+   {
+    "l": "09/12",
+    "v": 136257
+   },
+   {
+    "l": "10/12",
+    "v": 137796
+   },
+   {
+    "l": "11/12",
+    "v": 133874
+   },
+   {
+    "l": "12/12",
+    "v": 123042
+   }
+  ],
+  "spotifyDiario": [
+   {
+    "l": "16/11",
+    "v": 59723
+   },
+   {
+    "l": "17/11",
+    "v": 64807
+   },
+   {
+    "l": "18/11",
+    "v": 63254
+   },
+   {
+    "l": "19/11",
+    "v": 60800
+   },
+   {
+    "l": "20/11",
+    "v": 50733
+   },
+   {
+    "l": "21/11",
+    "v": 44999
+   },
+   {
+    "l": "22/11",
+    "v": 41095
+   },
+   {
+    "l": "23/11",
+    "v": 62437
+   },
+   {
+    "l": "24/11",
+    "v": 58755
+   },
+   {
+    "l": "25/11",
+    "v": 56960
+   },
+   {
+    "l": "26/11",
+    "v": 57354
+   },
+   {
+    "l": "27/11",
+    "v": 56411
+   },
+   {
+    "l": "28/11",
+    "v": 48766
+   },
+   {
+    "l": "29/11",
+    "v": 39885
+   },
+   {
+    "l": "30/11",
+    "v": 57956
+   },
+   {
+    "l": "01/12",
+    "v": 59982
+   },
+   {
+    "l": "02/12",
+    "v": 57479
+   },
+   {
+    "l": "03/12",
+    "v": 53648
+   },
+   {
+    "l": "04/12",
+    "v": 55404
+   },
+   {
+    "l": "05/12",
+    "v": 47339
+   },
+   {
+    "l": "06/12",
+    "v": 36580
+   },
+   {
+    "l": "07/12",
+    "v": 52236
+   },
+   {
+    "l": "08/12",
+    "v": 58663
+   },
+   {
+    "l": "09/12",
+    "v": 61809
+   },
+   {
+    "l": "10/12",
+    "v": 59536
+   },
+   {
+    "l": "11/12",
+    "v": 57101
+   },
+   {
+    "l": "12/12",
+    "v": 50545
+   },
+   {
+    "l": "13/12",
+    "v": 40999
+   }
+  ],
+  "plataformas28": [
+   {
+    "n": "YouTube",
+    "p": 52.8
+   },
+   {
+    "n": "Spotify",
+    "p": 42.6
+   },
+   {
+    "n": "Deezer",
+    "p": 2.3
+   },
+   {
+    "n": "Amazon",
+    "p": 1.7
+   },
+   {
+    "n": "Apple",
+    "p": 0.6
+   }
+  ],
+  "spotifySkip": "No Spotify, 19,7% das vezes a pessoa pulou a música antes do fim.",
+  "leituras": [
+   {
+    "lead": "−22,8%",
+    "title": "de agosto (pico) a novembro",
+    "detail": "Agosto teve 5,09 mi de streams; novembro, 3,93 mi. Em semanas: de 1,22 mi (início de agosto) para cerca de 900 mil nas últimas.",
+    "st": "aviso",
+    "stTxt": "queda"
+   },
+   {
+    "lead": "54,7%",
+    "title": "vêm de uma música só",
+    "detail": "“Se Eu Me Humilhar (Ao Vivo)” responde por 54,7% dos streams dos últimos 28 dias. O catálogo depende muito dela."
+   },
+   {
+    "lead": "96,5%",
+    "title": "dos streams são do Brasil",
+    "detail": "Quase nada de fora (medição de 02/06 a 01/12). É um público quase todo brasileiro."
+   }
+  ]
+ },
+ "ig": {
+  "seguidores": 49629,
+  "serie": [
+   {
+    "d": "06/12",
+    "v": 49682
+   },
+   {
+    "d": "07/12",
+    "v": 49661
+   },
+   {
+    "d": "08/12",
+    "v": 49669
+   },
+   {
+    "d": "09/12",
+    "v": 49678
+   },
+   {
+    "d": "10/12",
+    "v": 49674
+   },
+   {
+    "d": "11/12",
+    "v": 49660
+   },
+   {
+    "d": "12/12",
+    "v": 49650
+   },
+   {
+    "d": "13/12",
+    "v": 49642
+   },
+   {
+    "d": "14/12",
+    "v": 49629
+   }
+  ],
+  "leituras": [
+   {
+    "lead": "78.711",
+    "title": "views nos últimos 7 dias",
+    "detail": "É o total de vezes que seu conteúdo apareceu. Antes eram 125.932.",
+    "st": "aviso",
+    "stTxt": "−37,5%"
+   },
+   {
+    "lead": "28.525",
+    "title": "pessoas alcançadas em 7 dias",
+    "detail": "Pessoas diferentes que viram algo seu.",
+    "st": "aviso",
+    "stTxt": "−54%"
+   },
+   {
+    "lead": "−18",
+    "title": "seguidores a mais ou a menos em 7 dias",
+    "detail": "102 começaram a seguir e 120 deixaram de seguir.",
+    "st": "aviso",
+    "stTxt": "negativo"
+   },
+   {
+    "lead": "1.280.658",
+    "title": "views nos últimos 28 dias",
+    "detail": "Olhando o mês, o quadro é melhor: as views subiram e entraram 123 seguidores a mais do que saíram.",
+    "st": "ok",
+    "stTxt": "+4,2%"
+   },
+   {
+    "lead": "9.854",
+    "title": "views do Reels do balão (13/12)",
+    "detail": "Foi o melhor dos recentes: 393 interações, 57 comentários, 51 compartilhamentos."
+   },
+   {
+    "lead": "79,1%",
+    "title": "de quem viu a collab de Ibimirim não te seguia",
+    "detail": "5.103 views em poucas horas, quase todas de gente nova. Mas só 1 virou seguidor."
+   }
+  ],
+  "fonte": "Fonte: relatório diário da Jupira, 14/12/2026 às 06:06."
+ },
+ "gospel": {
+  "notas": [
+   {
+    "cat": "Prêmio",
+    "titulo": "Rosa de Saron leva o Gospel do Ano no Prêmio Multishow",
+    "texto": "Foi na quarta, 9/12, no Rio. Julliany Souza estava entre as indicadas, mas quem ganhou foi o Rosa de Saron, com “Casa”. Primeira vez que a música católica é indicada nessa categoria.",
+    "fonte": "Billboard Brasil",
+    "data": "10/12"
+   },
+   {
+    "cat": "Assunto",
+    "titulo": "O recado do Rosa de Saron ao receber o troféu",
+    "texto": "O vocalista pediu perdão por quando o nome de Deus é usado para afastar as pessoas. A fala foi na TV aberta e rendeu conversa no meio gospel.",
+    "fonte": "Veja",
+    "data": "10/12"
+   },
+   {
+    "cat": "Lançamento",
+    "titulo": "MC Guimê estreia no gospel com “Ateu”",
+    "texto": "Depois de 17 anos no funk, lançou na sexta, 11/12, sua primeira música gospel, com o trio Antes da Aurora.",
+    "fonte": "Billboard Brasil",
+    "data": "09/12"
+   },
+   {
+    "cat": "Lançamento",
+    "titulo": "Ana Paula Valadão lança “1976 – Hinos”",
+    "texto": "Segundo disco da série dos 50 anos dela, pela Onimusic: 10 hinos antigos com arranjo atual.",
+    "fonte": "Gospel Channel",
+    "data": "10/12"
+   },
+   {
+    "cat": "Boato",
+    "titulo": "MK Music estaria à venda (sem confirmação)",
+    "texto": "Quem disse foi o cantor Sérgio Lopes, num podcast. A gravadora não confirmou. Tratar como boato até haver comunicado oficial.",
+    "fonte": "Fuxico Gospel",
+    "data": "11/12"
+   },
+   {
+    "cat": "Turnê",
+    "titulo": "Oficina G3 anuncia mais quatro shows em janeiro",
+    "texto": "Extras de “O Ato Final” no fim de janeiro de 2027: Goiânia, Recife, Rio e Curitiba. Os dias exatos ainda não saíram.",
+    "fonte": "Fuxico Gospel",
+    "data": "11/12"
+   },
+   {
+    "cat": "Festival",
+    "titulo": "Marcha Para Jesus do Rio já tem as primeiras atrações de 2027",
+    "texto": "Sábado, 22/05/2027, na Praça da Apoteose: Thalles Roberto, Maria Marçal, Midian Lima, Paulo Neto e Samuel Eleotério.",
+    "fonte": "NT Gospel",
+    "data": "10/12"
+   },
+   {
+    "cat": "Lançamento",
+    "titulo": "Renascer Praise grava o álbum “Remember”",
+    "texto": "Gravação no sábado, 12/12, em São Paulo, com Julliany Souza e Get Worship. O álbum ainda não foi lançado.",
+    "fonte": "Agitomax",
+    "data": "14/12"
+   }
+  ],
+  "links": [
+   {
+    "title": "Rosa de Saron conquista o Prêmio Multishow",
+    "site": "Billboard Brasil",
+    "date": "10/12/2026",
+    "href": "https://billboard.com.br/rosa-de-saron-conquista-1o-premio-multishow/"
+   },
+   {
+    "title": "A alfinetada do Rosa de Saron após vencer Gospel do Ano",
+    "site": "Veja",
+    "date": "10/12/2026",
+    "href": "https://veja.abril.com.br/cultura/a-alfinetada-do-rosa-de-saron-apos-vencer-gospel-do-ano-no-premio-multishow/"
+   },
+   {
+    "title": "MC Guimê no gospel com “Ateu”",
+    "site": "Billboard Brasil",
+    "date": "09/12/2026",
+    "href": "https://billboard.com.br/mc-guime-gospel-ateu-clipe-exclusivo-2026/"
+   },
+   {
+    "title": "MK Music está à venda, revela cantor gospel",
+    "site": "Fuxico Gospel",
+    "date": "11/12/2026",
+    "href": "https://www.fuxicogospel.com.br/musica/mk-music-esta-a-venda-revela-famoso-cantor-gospel/"
+   },
+   {
+    "title": "Oficina G3 ganha quatro datas extras em janeiro de 2027",
+    "site": "Fuxico Gospel",
+    "date": "11/12/2026",
+    "href": "https://www.fuxicogospel.com.br/musica/turne-historica-do-oficina-g3-ganha-quatro-datas-extras-em-janeiro-de-2027/"
+   },
+   {
+    "title": "Marcha Para Jesus Rio anuncia cinco atrações para 2027",
+    "site": "NT Gospel",
+    "date": "10/12/2026",
+    "href": "https://ntgospel.com/entretenimento/marcha-para-jesus-rio-anuncia-cinco-atracoes-para-edicao-de-2027"
+   }
+  ],
+  "perfisTop": [
+   {
+    "nome": "Gabriela Rocha",
+    "mi": 9
+   },
+   {
+    "nome": "Isadora Pompeo",
+    "mi": 9
+   },
+   {
+    "nome": "Aline Barros",
+    "mi": 8
+   },
+   {
+    "nome": "Bruna Karla",
+    "mi": 7
+   },
+   {
+    "nome": "Fernandinho",
+    "mi": 6
+   },
+   {
+    "nome": "Maria Marçal",
+    "mi": 6
+   },
+   {
+    "nome": "Julliany Souza",
+    "mi": 5
+   },
+   {
+    "nome": "Thalles Roberto",
+    "mi": 5
+   },
+   {
+    "nome": "Cassiane",
+    "mi": 5
+   },
+   {
+    "nome": "Damares",
+    "mi": 4
+   },
+   {
+    "nome": "Kemilly Santos",
+    "mi": 4
+   },
+   {
+    "nome": "Anderson Freire",
+    "mi": 4
+   }
+  ],
+  "destaque": "A cantora do Prêmio Multishow é Julliany Souza (@jullianysouza). Ela foi indicada a Gospel do Ano, mas quem ganhou foi o Rosa de Saron. Ela dividiu a noite com a DISCOPRAISE em Ibimirim, em 13/12.",
+  "notaPerfis": "As 12 maiores contas entre os 30 perfis gospel que a Jupira passou a acompanhar. Seguidores no Instagram, valores arredondados da prévia pública de 14/12."
+ },
+ "cegos": [
+  {
+   "n": "1",
+   "t": "O Salmos Trap cresce com vídeo novo, não com vídeo antigo",
+   "d": "9 vídeos novos trouxeram 676 das 751 views da semana; os 25 antigos só 75. Se a produção parar, o crescimento tende a parar também."
+  },
+  {
+   "n": "2",
+   "t": "Os mixes longos ainda não decolaram",
+   "d": "19 vídeos longos somam 452 views, contra 1.801 dos 15 Shorts. Com 19 inscritos, o canal está longe dos 1.000 inscritos que o YouTube costuma pedir para monetizar."
+  },
+  {
+   "n": "3",
+   "t": "DISCOPRAISE: streams caindo e YouTube sem lançamento recente na aba Vídeos",
+   "d": "Os streams caíram 22,8% de agosto a novembro. Na aba Vídeos, os itens mais novos têm cerca de 1 ano (o lyric video mais recente que conferi é de 10/11/2025). Shorts recentes existem, mas não consegui ler as views deles."
+  },
+  {
+   "n": "4",
+   "t": "O Instagram da banda parece pequeno perto do resto (a confirmar)",
+   "d": "207,7 mil seguidores (fonte de terceiros) contra 1,05 mi no YouTube e cerca de 634 mil ouvintes no Spotify. Vale conferir o número real no perfil."
+  },
+  {
+   "n": "5",
+   "t": "A banda é a ponte para gente nova no seu Instagram",
+   "d": "A collab de Ibimirim com a DISCOPRAISE chegou em 79,1% de não seguidores, enquanto o alcance geral caiu 37,5% na semana. Mais conteúdo com a banda pode ajudar a recuperar alcance."
+  },
+  {
+   "n": "6",
+   "t": "Os streams da DISCOPRAISE dependem de uma música e de dois canais",
+   "d": "Mais da metade dos streams de 28 dias é de “Se Eu Me Humilhar”, e YouTube + Spotify somam 95%. Um lançamento forte novo diversificaria."
+  }
+ ],
+ "fontes": {
+  "linhas": [
+   [
+    "Salmos Trap e Cantando Memórias",
+    "Radar, coleta corrigida (YouTube público)",
+    "14/12, 09:02 (Brasília)"
+   ],
+   [
+    "Série do Salmos Trap",
+    "Coletas diárias do Radar",
+    "04 a 08/12 e 14/12"
+   ],
+   [
+    "YouTube e Spotify da DISCOPRAISE",
+    "Páginas públicas dos dois",
+    "14/12, ~23:45"
+   ],
+   [
+    "Streams",
+    "Painel The Orchard",
+    "14/12 (dados até 12/12)"
+   ],
+   [
+    "Instagram @claytonolee",
+    "Relatório da Jupira",
+    "06 a 14/12"
+   ],
+   [
+    "Mercado gospel",
+    "Imprensa gospel e Billboard Brasil",
+    "08 a 14/12"
+   ],
+   [
+    "Perfis gospel",
+    "Lista de 30 da Jupira, prévia pública do Instagram",
+    "14/12"
+   ]
+  ],
+  "semColeta": [
+   "Salmos Trap de 09 a 13/12",
+   "Cantando Memórias: semana anterior e Spotify",
+   "DJ Tropeiro: canal não encontrado no YouTube",
+   "Views totais do canal da DISCOPRAISE e views dos Shorts (não aparecem na página pública)",
+   "Instagram da DISCOPRAISE: a confirmar no perfil"
+  ]
+ }
+}

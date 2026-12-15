@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b10">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Painel Labs">
+<title>Painel Labs — Clayton O'Lee</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="icons/mark.svg" alt="" class="mark" width="44" height="40">
+    <div>
+      <h1>Painel Labs</h1>
+      <p class="sub">Clayton O'Lee · Sakigake Labs</p>
+    </div>
+  </div>
+  <button id="btnRefresh" class="ghost" aria-label="Atualizar números" title="Atualizar">↻</button>
+</header>
+<nav id="chips" class="chips" aria-label="Seções"></nav>
+<div id="ios" class="ios" hidden>
+  <span>Para ter o app na tela inicial: toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>.</span>
+  <button id="iosClose" class="ghost" aria-label="Fechar">✕</button>
+</div>
+<main id="app"><p class="loading">Carregando os números…</p></main>
+<footer class="foot"><p id="stamp"></p><p class="tiny">Painel privado · não aparece em buscadores · DISCOPRAISE, Salmos Trap e Cantando Memórias</p></footer>
+<script src="js/vault.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
