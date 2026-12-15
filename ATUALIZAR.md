@@ -1,6 +1,10 @@
 # Como atualizar o Painel Labs (passo a passo curto)
 
-O painel é um site estático (PWA). Os números ficam em dois arquivos:
+O painel é um site estático (PWA) publicado no GitHub Pages:
+**https://sakigake-bot.github.io/painel-labs/**
+Repositório público: **sakigake-bot/painel-labs**, branch `main`, pasta raiz. Push pelo `gh` já logado na caixa (HTTPS).
+
+Os números ficam em dois arquivos:
 
 - **data.json** (público): tudo menos dinheiro. Tem o carimbo "atualizadoEm".
 - **money.enc.json** (trancado com senha): receita e saldo da The Orchard. Nunca edite este arquivo à mão.
@@ -23,13 +27,15 @@ O painel é um site estático (PWA). Os números ficam em dois arquivos:
 ## 3. Publicar
 ```
 cd /workspace/painel-app
-git add -A && git commit -m "Atualiza números de AAAA-MM-DD" && git push
+git pull --ff-only
+git add -A && git commit -m "Atualiza números de AAAA-MM-DD" && git push origin main
 ```
-O GitHub Pages republica sozinho em cerca de 1 minuto. O celular pega os números novos na próxima vez que o app abrir (ou no botão ↻ do topo).
+O GitHub Pages republica sozinho em cerca de 1 minuto. Para conferir:
+`curl -s -o /dev/null -w "%{http_code}\n" https://sakigake-bot.github.io/painel-labs/data.json` O celular pega os números novos na próxima vez que o app abrir (ou no botão ↻ do topo).
 
 ## Regras
 - Se mudar algum arquivo do app (HTML, CSS, JS, ícones), troque também `VERSAO` no começo de `sw.js` (ex.: painel-v2). Só trocar data.json ou money.enc.json NÃO precisa.
-- Nunca copie o money.json para dentro de /workspace/painel-app.
+- Nunca copie o money.json para dentro de /workspace/painel-app: o repositório é PÚBLICO (necessário para o Pages grátis). Antes do push, rode `node scripts/test_money.js`.
 - Se a senha mudar: rode o passo 2 com a senha nova. Quem já abriu o app precisa digitar a senha nova.
 - Números sem coleta continuam escritos como "sem coleta"; não invente valor.
 
