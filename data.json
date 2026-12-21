@@ -1,48 +1,48 @@
 {
  "versao": 1,
- "atualizadoEm": "14/12/2026, 23:59 (Recife, UTC-3)",
- "frase": "O Salmos Trap cresce devagar e estável (cerca de 107 views por dia), a DISCOPRAISE segue grande mas com streams em queda desde agosto, e o seu Instagram perdeu alcance esta semana.",
+ "atualizadoEm": "21/12/2026, 07:40 (Recife, UTC-3)",
+ "frase": "O Salmos Trap cresceu bem menos nesta semana (+196 views, cerca de 28 por dia), o seu Instagram recuperou views nos últimos 7 dias (+67,9%), e a The Orchard ficou sem coleta nova porque pediu login.",
  "topo": [
   {
-   "v": 2253,
+   "v": 2449,
    "tipo": "n",
    "rotulo": "Salmos Trap: views",
-   "det": "+751 em 7 dias. View é cada vez que alguém assistiu a um vídeo."
+   "det": "+196 em 7 dias (eram 2.253 em 14/12). View é cada vez que alguém assistiu a um vídeo."
   },
   {
-   "v": 19,
+   "v": 18,
    "tipo": "n",
    "rotulo": "Salmos Trap: inscritos",
-   "det": "+2 na semana. Inscrito é quem segue o canal."
+   "det": "−1 na semana (eram 19). Inscrito é quem segue o canal."
   },
   {
-   "v": 699,
+   "v": 765,
    "tipo": "n",
    "rotulo": "Cantando Memórias: views",
-   "det": "1 inscrito. Primeira semana com vídeos medida, sem comparação ainda."
+   "det": "1 inscrito. +66 views desde 14/12 (eram 699), agora com 6 vídeos."
   },
   {
    "v": "1,05 mi",
    "tipo": "t",
    "rotulo": "DISCOPRAISE: inscritos no YouTube",
-   "det": "Canal oficial, 530 vídeos. Lido em 14/12 à noite."
+   "det": "Canal oficial, 530 vídeos. Última leitura em 14/12; sem coleta nova em 21/12."
   },
   {
    "v": 633848,
    "tipo": "n",
    "rotulo": "DISCOPRAISE: ouvintes mensais no Spotify",
-   "det": "Pessoas diferentes que ouviram no último mês. Eram 618.410 em 02/12 (+15.438). O painel da The Orchard marca 632,09 mil, com 350,73 mil seguidores."
+   "det": "Pessoas diferentes que ouviram no último mês. Última leitura em 14/12 (eram 618.410 em 02/12). Sem coleta nova em 21/12. O painel da The Orchard marcava 632,09 mil, com 350,73 mil seguidores."
   },
   {
-   "v": 49629,
+   "v": 49624,
    "tipo": "n",
    "rotulo": "Seu Instagram: seguidores",
-   "det": "−13 em relação a ontem e −53 desde 06/12. Variação pequena, mas só para baixo."
+   "det": "−15 em relação a ontem e −5 desde 14/12. Na semana oscilou entre 49.624 e 49.649."
   }
  ],
  "salmos": {
-  "inscritos": 19,
-  "views": 2253,
+  "inscritos": 18,
+  "views": 2449,
   "serie": [
    {
     "d": "04/12",
@@ -73,24 +73,29 @@
     "d": "14/12",
     "views": 2253,
     "subs": 19
+   },
+   {
+    "d": "21/12",
+    "views": 2449,
+    "subs": 18
    }
   ],
-  "shortsViews": 1801,
-  "shortsQtd": 15,
-  "longosViews": 452,
+  "shortsViews": 1955,
+  "shortsQtd": 19,
+  "longosViews": 494,
   "longosQtd": 19,
   "topo": [
    {
     "nome": "Salmo 91 Cantado: Debaixo das Tuas Asas",
     "tipo": "Short",
-    "views": 357,
-    "delta": 0
+    "views": 358,
+    "delta": 1
    },
    {
     "nome": "Salmo 13: A madrugada não anda",
     "tipo": "Short",
     "views": 260,
-    "delta": null
+    "delta": 0
    },
    {
     "nome": "Salmo 139: Mesmo no escuro",
@@ -102,13 +107,13 @@
     "nome": "Salmo 121 Cantado: Elevo os Meus Olhos",
     "tipo": "Short",
     "views": 183,
-    "delta": 2
+    "delta": 0
    },
    {
     "nome": "Salmo 1: Tem gente que seca no caminho",
     "tipo": "Short",
     "views": 174,
-    "delta": null
+    "delta": 0
    },
    {
     "nome": "Salmo 63: Ainda é madrugada",
@@ -120,7 +125,7 @@
     "nome": "Salmo 130: Do fundo do poço",
     "tipo": "Short",
     "views": 111,
-    "delta": null
+    "delta": 0
    },
    {
     "nome": "Salmo 1 (vídeo antigo)",
@@ -129,91 +134,96 @@
     "delta": 0
    },
    {
+    "nome": "Mix 37 min Lo-Fi Trap Gospel (dormir e orar)",
+    "tipo": "Vídeo longo",
+    "views": 78,
+    "delta": 19
+   },
+   {
+    "nome": "Salmo 27 Cantado: O Senhor é a Minha Luz",
+    "tipo": "Short",
+    "views": 71,
+    "delta": null
+   },
+   {
     "nome": "Salmo 57 Cantado: Até a Tempestade Passar",
     "tipo": "Short",
     "views": 70,
-    "delta": 5
-   },
-   {
-    "nome": "Mix 37 min Lo-Fi Trap Gospel (dormir e orar)",
-    "tipo": "Vídeo longo",
-    "views": 59,
-    "delta": 43
+    "delta": 0
    },
    {
     "nome": "Mix 40 min Salmos de Proteção para Dormir",
     "tipo": "Vídeo longo",
-    "views": 48,
-    "delta": 8
+    "views": 55,
+    "delta": 7
+   },
+   {
+    "nome": "Salmo 103 Cantado: Bendize, Ó Minha Alma",
+    "tipo": "Short",
+    "views": 45,
+    "delta": null
+   },
+   {
+    "nome": "Salmo 23 Cantado: O Senhor é o Meu Pastor",
+    "tipo": "Short",
+    "views": 45,
+    "delta": null
+   },
+   {
+    "nome": "Trap inspirado no Salmo 2",
+    "tipo": "Short",
+    "views": 44,
+    "delta": null
    },
    {
     "nome": "Salmo 23 (vídeo antigo)",
     "tipo": "Vídeo longo",
     "views": 43,
     "delta": 0
-   },
-   {
-    "nome": "SALMO 4 (vídeo antigo)",
-    "tipo": "Vídeo longo",
-    "views": 42,
-    "delta": 0
-   },
-   {
-    "nome": "Mix 1 hora Salmos para Dormir em Paz",
-    "tipo": "Vídeo longo",
-    "views": 22,
-    "delta": 2
-   },
-   {
-    "nome": "Salmo 13 Lo-Fi pra Noite Pesada",
-    "tipo": "Vídeo longo",
-    "views": 14,
-    "delta": null
-   },
-   {
-    "nome": "Mix 3 horas Salmo 91 para Dormir",
-    "tipo": "Vídeo longo",
-    "views": 13,
-    "delta": 6
    }
   ],
-  "texto": "Sem coleta de 09 a 13/12: o gráfico pula direto de 08 para 14/12. Mesmo assim o ritmo é parecido: cerca de 104 views por dia entre 04 e 07/12 e cerca de 107 por dia entre 07 e 14/12.",
+  "texto": "De 14/12 a 21/12 o canal ganhou 196 views, cerca de 28 por dia. Na semana anterior o ritmo era de cerca de 107 por dia. Os inscritos foram de 19 para 18. Continua sem coleta de 09 a 13/12.",
   "leituras": [
    {
     "lead": "80%",
     "title": "das views vêm de Shorts",
-    "detail": "Cada Short rende em média 120 views; cada vídeo longo, cerca de 24."
+    "detail": "Os 19 Shorts somam 1.955 views; os 19 vídeos longos. 494."
    },
    {
-    "lead": "90%",
-    "title": "do crescimento da semana veio de vídeos novos",
-    "detail": "Os 9 vídeos novos somaram 676 views. Os 25 antigos subiram só +75."
+    "lead": "+196",
+    "title": "views na semana, bem menos que as +751 da semana anterior",
+    "detail": "O ritmo caiu de cerca de 107 para cerca de 28 views por dia. Os Shorts que mais aparecem quase não subiram."
    },
    {
-    "lead": "+43",
-    "title": "o mix de 37 minutos foi o que mais subiu entre os antigos",
-    "detail": "Um sinal pequeno, mas é o formato longo que a gente quer fazer crescer."
+    "lead": "+19",
+    "title": "o mix de 37 minutos foi o que mais subiu",
+    "detail": "Foi de 59 para 78 views. É o formato longo que a gente quer fazer crescer, mas ainda em números pequenos."
    }
   ],
-  "aviso": "O canal está vivo e crescendo todo dia, mas ainda em números pequenos (19 inscritos). Quem puxa são os Shorts novos. Os mixes longos, que dão horas assistidas, ainda estão fracos."
+  "aviso": "O canal continua pequeno (18 inscritos) e cresceu pouco nesta semana. Quem puxa ainda são os Shorts. Os mixes longos, que dão horas assistidas, seguem fracos, embora o de 37 minutos tenha sido o que mais subiu."
  },
  "cantando": {
-  "views": 699,
+  "views": 765,
   "videosLista": [
    {
     "nome": "Amanhã: Aniversário da Mãe (música dia 11 no Spotify)",
     "tipo": "Short",
-    "views": 280
+    "views": 284
    },
    {
     "nome": "Manda pra sua mãe: a música de aniversário (prévia)",
     "tipo": "Short",
-    "views": 173
+    "views": 176
    },
    {
     "nome": "Cheiro de café de mãe",
     "tipo": "Short",
-    "views": 163
+    "views": 172
+   },
+   {
+    "nome": "Música de Aniversário para Mãe (com letra)",
+    "tipo": "Vídeo longo",
+    "views": 57
    },
    {
     "nome": "Cada fio de prata no seu cabelo é uma oração",
@@ -221,19 +231,19 @@
     "views": 45
    },
    {
-    "nome": "Música de Aniversário para Mãe (com letra)",
+    "nome": "Música de Aniversário para Pai (com letra)",
     "tipo": "Vídeo longo",
-    "views": 38
+    "views": 31
    }
   ],
-  "texto": "Os 5 vídeos somam 699 views e o canal tem 1 inscrito. É a primeira coleta com vídeos, então não dá para dizer ainda se está subindo. Os Shorts da série “música para mãe” puxam tudo: o do lançamento de “Aniversário da Mãe” é o mais visto (280). Números da música no Spotify: sem coleta."
+  "texto": "Os 6 vídeos somam 765 views e o canal tem 1 inscrito. Desde 14/12 foram +66 views (eram 699). Entrou um vídeo novo, “Música de Aniversário para Pai”, com 31 views, e o vídeo longo de aniversário para mãe foi o que mais subiu (+19). O Short do lançamento de “Aniversário da Mãe” segue o mais visto (284). Números da música no Spotify: sem coleta."
  },
  "disco": {
   "ytInscritos": "1,05 mi",
   "ytVideos": 530,
   "spotifyOuvintes": 633848,
   "spotifySeguidores": 350730,
-  "igSeguidores": "207,7 mil",
+  "igSeguidores": "214.181",
   "maisVistos": [
    {
     "nome": "Se Eu Me Humilhar (Ao Vivo)",
@@ -344,23 +354,23 @@
    {
     "onde": "YouTube",
     "num": "1,05 mi inscritos · 530 vídeos",
-    "lido": "14/12, ~23:45",
+    "lido": "14/12, ~23:45 (sem coleta nova em 21/12)",
     "st": "ok",
     "stTxt": "Confirmado"
    },
    {
     "onde": "Spotify",
     "num": "633.848 ouvintes mensais",
-    "lido": "14/12, ~23:45",
+    "lido": "14/12, ~23:45 (sem coleta nova em 21/12)",
     "st": "ok",
     "stTxt": "Confirmado"
    },
    {
     "onde": "Instagram @discopraise",
-    "num": "207,7 mil seguidores",
-    "lido": "data desconhecida",
-    "st": "aviso",
-    "stTxt": "A confirmar"
+    "num": "214.181 seguidores",
+    "lido": "21/12, 02:57",
+    "st": "ok",
+    "stTxt": "Confirmado"
    },
    {
     "onde": "Views totais do canal",
@@ -370,13 +380,13 @@
     "stTxt": "Sem coleta"
    }
   ],
-  "nota": "Como conferi que é a banda oficial: o canal se apresenta como “canal oficial da DISCOPRAISE”, e a página do Spotify tem a biografia com você, Cláudio Gomez e Jota Albuquerque. O Instagram bloqueou a leitura direta; o número acima vem de um site de terceiros e precisa ser conferido no perfil.",
+  "nota": "Como conferi que é a banda oficial: o canal se apresenta como “canal oficial da DISCOPRAISE”, e a página do Spotify tem a biografia com você, Cláudio Gomez e Jota Albuquerque. O Instagram da banda agora vem do relatório da Jupira (214.181 seguidores em 21/12), no lugar do número de terceiros da semana passada (207,7 mil). YouTube e Spotify da banda: sem coleta nova em 21/12.",
   "notaYt": "Os valores de views do YouTube vêm arredondados pelo próprio site. “Se Eu Me Humilhar” sozinha tem 338 milhões de views, mais que todas as outras da lista juntas.",
   "notaSpotify": "Músicas mais tocadas da DISCOPRAISE no Spotify, desde sempre. “Plays” é cada vez que alguém tocou a música."
  },
  "orchard": {
   "lido": "14/12/2026",
-  "texto": "Fonte: painel The Orchard, leitura de 14/12/2026 (dados diários de 01/06 a 12/12). Stream é cada vez que alguém tocou uma música no Spotify, YouTube, Deezer e outras plataformas. *Dezembro vai só até 12/12.",
+  "texto": "Sem coleta nova em 21/12/2026: a The Orchard pediu login, então os números abaixo continuam os da leitura de 14/12/2026 (dados diários de 01/06 a 12/12). Stream é cada vez que alguém tocou uma música no Spotify, YouTube, Deezer e outras plataformas. *Dezembro vai só até 12/12.",
   "kpis": [
    {
     "v": "839,29 mil",
@@ -811,7 +821,7 @@
   ]
  },
  "ig": {
-  "seguidores": 49629,
+  "seguidores": 49624,
   "serie": [
    {
     "d": "06/12",
@@ -848,49 +858,77 @@
    {
     "d": "14/12",
     "v": 49629
+   },
+   {
+    "d": "15/12",
+    "v": 49641
+   },
+   {
+    "d": "16/12",
+    "v": 49625
+   },
+   {
+    "d": "17/12",
+    "v": 49629
+   },
+   {
+    "d": "18/12",
+    "v": 49636
+   },
+   {
+    "d": "19/12",
+    "v": 49649
+   },
+   {
+    "d": "20/12",
+    "v": 49639
+   },
+   {
+    "d": "21/12",
+    "v": 49624
    }
   ],
   "leituras": [
    {
-    "lead": "78.711",
+    "lead": "135.028",
     "title": "views nos últimos 7 dias",
-    "detail": "É o total de vezes que seu conteúdo apareceu. Antes eram 125.932.",
-    "st": "aviso",
-    "stTxt": "−37,5%"
+    "detail": "É o total de vezes que seu conteúdo apareceu, de 13 a 19/12. Antes eram 80.402.",
+    "st": "ok",
+    "stTxt": "+67,9%"
    },
    {
-    "lead": "28.525",
-    "title": "pessoas alcançadas em 7 dias",
-    "detail": "Pessoas diferentes que viram algo seu.",
-    "st": "aviso",
-    "stTxt": "−54%"
+    "lead": "41.253",
+    "title": "pessoas que viram algo seu em 7 dias",
+    "detail": "Pessoas diferentes que viram seu conteúdo.",
+    "st": "ok",
+    "stTxt": "+42,5%"
    },
    {
-    "lead": "−18",
+    "lead": "−8",
     "title": "seguidores a mais ou a menos em 7 dias",
-    "detail": "102 começaram a seguir e 120 deixaram de seguir.",
+    "detail": "139 começaram a seguir e 147 deixaram de seguir (13 a 19/12).",
     "st": "aviso",
     "stTxt": "negativo"
    },
    {
-    "lead": "1.280.658",
+    "lead": "704.161",
     "title": "views nos últimos 28 dias",
-    "detail": "Olhando o mês, o quadro é melhor: as views subiram e entraram 123 seguidores a mais do que saíram.",
-    "st": "ok",
-    "stTxt": "+4,2%"
+    "detail": "Olhando o mês, o quadro ainda é de queda em relação aos 28 dias anteriores.",
+    "st": "aviso",
+    "stTxt": "−63,2%"
    },
    {
-    "lead": "9.854",
-    "title": "views do Reels do balão (13/12)",
-    "detail": "Foi o melhor dos recentes: 393 interações, 57 comentários, 51 compartilhamentos."
+    "lead": "77.893",
+    "title": "views da collab Culto dos Atletas (16/12)",
+    "detail": "83,9% dessas views vieram de quem não te segue. Foi a peça de maior alcance da semana."
    },
    {
-    "lead": "79,1%",
-    "title": "de quem viu a collab de Ibimirim não te seguia",
-    "detail": "5.103 views em poucas horas, quase todas de gente nova. Mas só 1 virou seguidor."
+    "lead": "−5",
+    "title": "seguidores desde 14/12",
+    "detail": "Eram 49.629 em 14/12 e são 49.624 em 21/12. No meio da semana chegou a 49.649."
    }
   ],
-  "fonte": "Fonte: relatório diário da Jupira, 14/12/2026 às 06:06."
+  "fonte": "Fonte: relatório diário da Jupira, 21/12/2026 às 02:57. Os números de 7 e 28 dias vão até 19/12, porque o Instagram fecha esses dados com atraso."
  },
  "gospel": {
   "notas": [
@@ -1045,13 +1083,13 @@
  "cegos": [
   {
    "n": "1",
-   "t": "O Salmos Trap cresce com vídeo novo, não com vídeo antigo",
-   "d": "9 vídeos novos trouxeram 676 das 751 views da semana; os 25 antigos só 75. Se a produção parar, o crescimento tende a parar também."
+   "t": "O Salmos Trap quase parou de crescer nesta semana",
+   "d": "Foram +196 views em 7 dias, contra +751 na semana anterior: de cerca de 107 para cerca de 28 views por dia. Os Shorts mais vistos quase não subiram."
   },
   {
    "n": "2",
    "t": "Os mixes longos ainda não decolaram",
-   "d": "19 vídeos longos somam 452 views, contra 1.801 dos 15 Shorts. Com 19 inscritos, o canal está longe dos 1.000 inscritos que o YouTube costuma pedir para monetizar."
+   "d": "19 vídeos longos somam 494 views. contra 1.955 dos 19 Shorts. Com 18 inscritos. o canal está longe dos 1.000 inscritos que o YouTube costuma pedir para monetizar."
   },
   {
    "n": "3",
@@ -1060,13 +1098,13 @@
   },
   {
    "n": "4",
-   "t": "O Instagram da banda parece pequeno perto do resto (a confirmar)",
-   "d": "207,7 mil seguidores (fonte de terceiros) contra 1,05 mi no YouTube e cerca de 634 mil ouvintes no Spotify. Vale conferir o número real no perfil."
+   "t": "O Instagram da banda é menor que o YouTube e o Spotify, mas maior do que parecia",
+   "d": "O relatório da Jupira mostra 214.181 seguidores em 21/12, e não os 207,7 mil de terceiros da semana passada. Ainda assim, é bem menos que 1,05 mi no YouTube e cerca de 634 mil ouvintes no Spotify (leituras de 14/12)."
   },
   {
    "n": "5",
-   "t": "A banda é a ponte para gente nova no seu Instagram",
-   "d": "A collab de Ibimirim com a DISCOPRAISE chegou em 79,1% de não seguidores, enquanto o alcance geral caiu 37,5% na semana. Mais conteúdo com a banda pode ajudar a recuperar alcance."
+   "t": "A banda continua sendo a ponte para gente nova no seu Instagram",
+   "d": "A collab Culto dos Atletas teve 77.893 views, 83,9% de quem não te segue, e as views dos últimos 7 dias subiram 67,9%. Mas o saldo de seguidores da semana ainda foi −8."
   },
   {
    "n": "6",
@@ -1078,28 +1116,28 @@
   "linhas": [
    [
     "Salmos Trap e Cantando Memórias",
-    "Radar, coleta corrigida (YouTube público)",
-    "14/12, 09:02 (Brasília)"
+    "Sakigake Radar nº 6 (YouTube público)",
+    "21/12, 05:00 (Brasília)"
    ],
    [
     "Série do Salmos Trap",
-    "Coletas diárias do Radar",
-    "04 a 08/12 e 14/12"
+    "Coletas do Radar",
+    "04 a 08/12, 14/12 e 21/12"
    ],
    [
     "YouTube e Spotify da DISCOPRAISE",
     "Páginas públicas dos dois",
-    "14/12, ~23:45"
+    "14/12 (sem coleta nova em 21/12)"
    ],
    [
     "Streams",
     "Painel The Orchard",
-    "14/12 (dados até 12/12)"
+    "14/12, dados até 12/12 (sem coleta nova em 21/12: pediu login)"
    ],
    [
-    "Instagram @claytonolee",
+    "Instagram @claytonolee e @discopraise",
     "Relatório da Jupira",
-    "06 a 14/12"
+    "21/12, 02:57"
    ],
    [
     "Mercado gospel",
@@ -1113,11 +1151,12 @@
    ]
   ],
   "semColeta": [
+   "The Orchard em 21/12: pediu login, números mantidos da leitura de 14/12",
    "Salmos Trap de 09 a 13/12",
    "Cantando Memórias: semana anterior e Spotify",
    "DJ Tropeiro: canal não encontrado no YouTube",
    "Views totais do canal da DISCOPRAISE e views dos Shorts (não aparecem na página pública)",
-   "Instagram da DISCOPRAISE: a confirmar no perfil"
+   "YouTube e Spotify da DISCOPRAISE em 21/12: sem coleta nova"
   ]
  }
 }
